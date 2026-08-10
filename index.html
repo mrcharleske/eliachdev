@@ -2,182 +2,546 @@
 <html lang="en"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260810-05-2b86cd6","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/7949ff62d67710d5.telemetry_sdk.js" integrity="sha512-KIvXA82Di44YY/RH9/63A9MuTuavYgDFG8PfErJn7Wli4K0LAOk+coo/aPXk3+ZNL96nHh9VYD4PE+fLes+laQ=="></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tech Kid — Digital Technology Studio</title>
+  <title>Tech Kid — Web Development &amp; Digital Growth</title>
+  <meta name="description" content="Tech Kid builds high-performance websites, digital experiences and social media solutions that help businesses grow online.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="REPLACE_WITH_DOMAIN/">
+  <meta property="og:title" content="Tech Kid — Web Development &amp; Digital Growth">
+  <meta property="og:description" content="Tech Kid builds high-performance websites, digital experiences and social media solutions that help businesses grow online.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="REPLACE_WITH_DOMAIN/">
+  <meta property="og:image" content="REPLACE_WITH_DOMAIN/assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tech Kid — Web Development &amp; Digital Growth">
+  <meta name="twitter:description" content="Tech Kid builds high-performance websites, digital experiences and social media solutions that help businesses grow online.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.svg">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg-primary: #0a0a0b;
-      --bg-secondary: #111113;
-      --bg-card: #161618;
-      --bg-card-hover: #1c1c1f;
-      --border: #222225;
-      --border-light: #2a2a2e;
-      --text-primary: #f0f0f2;
-      --text-secondary: #8a8a95;
-      --text-muted: #5a5a65;
-      --accent: #6366f1;
-      --accent-hover: #818cf8;
-      --accent-glow: rgba(99, 102, 241, 0.15);
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'DM Sans', sans-serif; background: var(--bg-primary); color: var(--text-primary); overflow-x: hidden; }
-
-    .nav-blur { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); background: rgba(10,10,11,0.8); }
-    .hero-heading { font-size: clamp(2.8rem, 8vw, 6.5rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 800; }
-    .hero-sub { font-size: clamp(1.2rem, 3vw, 2rem); font-weight: 600; letter-spacing: -0.01em; }
-
-    .glass-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; transition: all 0.3s ease; }
-    .glass-card:hover { background: var(--bg-card-hover); border-color: var(--border-light); transform: translateY(-4px); }
-
-    .btn-primary { background: var(--accent); color: #fff; padding: 14px 28px; border-radius: 10px; font-weight: 600; font-size: 0.95rem; transition: all 0.3s ease; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; border: none; cursor: pointer; }
-    .btn-primary:hover { background: var(--accent-hover); box-shadow: 0 0 30px var(--accent-glow); transform: translateY(-2px); }
-    .btn-secondary { color: var(--text-secondary); padding: 14px 28px; border-radius: 10px; font-weight: 500; font-size: 0.95rem; border: 1px solid var(--border); transition: all 0.3s ease; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; cursor: pointer; background: transparent; }
-    .btn-secondary:hover { border-color: var(--text-secondary); color: var(--text-primary); }
-
-    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .fade-up.visible { opacity: 1; transform: translateY(0); }
-
-    .floating { animation: float 6s ease-in-out infinite; }
-    .floating-delay { animation: float 6s ease-in-out infinite; animation-delay: -3s; }
-    @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-15px); } }
-
-    .hero-reveal { animation: revealUp 1s ease forwards; opacity: 0; }
-    .hero-reveal-d1 { animation-delay: 0.1s; }
-    .hero-reveal-d2 { animation-delay: 0.3s; }
-    .hero-reveal-d3 { animation-delay: 0.5s; }
-    .hero-reveal-d4 { animation-delay: 0.7s; }
-    @keyframes revealUp { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
-
-    .project-img { aspect-ratio: 16/10; object-fit: cover; border-radius: 12px; width: 100%; }
-    .service-icon { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: var(--accent-glow); color: var(--accent); }
-
-    .mobile-nav { position: fixed; inset: 0; background: var(--bg-primary); z-index: 90; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
-    .mobile-nav.open { opacity: 1; pointer-events: all; }
-    .mobile-nav a { font-size: 1.5rem; font-weight: 600; color: var(--text-primary); text-decoration: none; }
-
-    .gradient-text { background: linear-gradient(135deg, var(--accent), #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-
-    .section-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--accent); font-weight: 600; }
-
-    .step-number { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--accent-glow); color: var(--accent); font-weight: 700; font-size: 0.9rem; flex-shrink: 0; }
-
-    .form-input { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; color: var(--text-primary); font-family: inherit; font-size: 0.95rem; width: 100%; transition: border-color 0.3s ease; }
-    .form-input:focus { outline: none; border-color: var(--accent); }
-    .form-input::placeholder { color: var(--text-muted); }
-
-    .footer-link { color: var(--text-secondary); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
-    .footer-link:hover { color: var(--text-primary); }
+    :root{--ink:#090a0d;--panel:#111319;--panel-2:#171a21;--paper:#f3f1ea;--muted:#9ba0aa;--line:rgba(243,241,234,.14);--acid:#c7ff45;--acid-dim:rgba(199,255,69,.14);--radius:1.35rem;--radius-sm:.75rem;--max:1240px;--gutter:clamp(1.2rem,4vw,4rem);--shadow:0 24px 70px rgba(0,0,0,.3);--ease:cubic-bezier(.2,.8,.2,1)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;background:var(--ink)} body{margin:0;width:100%;overflow-x:hidden;background:var(--ink);color:var(--paper);font-family:"DM Sans",sans-serif} a{color:inherit;text-decoration:none} button,input,textarea,select{font:inherit} button{cursor:pointer} :focus-visible{outline:2px solid var(--acid);outline-offset:4px}.shell{width:100%;max-width:var(--max);margin:auto;padding-inline:var(--gutter)}.mono{font-family:"DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}.eyebrow{display:flex;gap:.65rem;align-items:center;color:var(--acid);font:500 .72rem "DM Mono",monospace;letter-spacing:.1em}.eyebrow:before{content:"";width:1.8rem;height:1px;background:currentColor}.site-header{position:sticky;top:0;z-index:50;border-bottom:1px solid transparent;transition:.35s var(--ease)}.site-header.scrolled{background:rgba(9,10,13,.82);backdrop-filter:blur(18px);border-color:var(--line)}.nav-row{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{font:700 clamp(1.2rem,2vw,1.5rem)/1 "DM Sans",sans-serif;letter-spacing:-.09em}.brand span{color:var(--acid)}.desktop-nav{display:flex;gap:1.65rem;color:var(--muted);font-size:.88rem}.desktop-nav a:hover{color:var(--paper)}.button{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:.88rem 1.15rem;border:1px solid var(--line);border-radius:999px;transition:.25s var(--ease);font-weight:600;font-size:.88rem}.button:hover{transform:translateY(-2px);border-color:var(--acid)}.button.primary{color:var(--ink);background:var(--acid);border-color:var(--acid)}.button.primary:hover{box-shadow:0 0 28px rgba(199,255,69,.25)}.menu-button{display:none;background:none;color:var(--paper);border:0;padding:.6rem}.drawer{position:fixed;inset:0;z-index:70;visibility:hidden;opacity:0;pointer-events:none;background:rgba(9,10,13,.98);padding:1.5rem var(--gutter);transition:.3s var(--ease)}.drawer.open{visibility:visible;opacity:1;pointer-events:auto}.drawer-top{display:flex;justify-content:space-between}.drawer nav{display:grid;gap:1.2rem;margin-top:18vh}.drawer nav a{font-size:clamp(2.3rem,10vw,4.5rem);letter-spacing:-.08em;font-weight:600}.hero{position:relative;padding:clamp(5rem,10vw,9rem) 0 4rem;min-height:calc(92 * min(var(--vh,1vh),1vh));display:flex;align-items:center;overflow:hidden}.hero:after{content:"";position:absolute;width:48vw;height:48vw;right:-18vw;top:2%;background:radial-gradient(circle,rgba(199,255,69,.12),transparent 66%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem}.hero h1{max-width:760px;margin:.9rem 0 1.2rem;font-size:clamp(3.2rem,7.7vw,7.8rem);line-height:.88;letter-spacing:-.1em}.hero-lead{max-width:530px;color:var(--muted);font-size:clamp(1rem,1.6vw,1.25rem);line-height:1.55}.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}.visual{position:relative;min-height:430px}.browser{position:absolute;inset:8% 3% 6% 4%;padding:1rem;border:1px solid rgba(243,241,234,.22);border-radius:1.1rem;background:linear-gradient(135deg,#20242d,#0d0e12);box-shadow:var(--shadow);transform:rotate(-5deg);overflow:hidden}.dots{display:flex;gap:5px}.dots b{width:7px;height:7px;border-radius:50%;background:#59606e}.browser-line{height:8px;width:45%;margin:17% 0 5%;background:var(--paper)}.browser-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:.7rem}.browser-grid div{height:135px;border-radius:.55rem;background:linear-gradient(145deg,rgba(199,255,69,.7),rgba(199,255,69,.08))}.browser-grid div+div{background:#2b303c}.float-card{position:absolute;right:2%;top:4%;width:44%;padding:1rem;border:1px solid var(--line);border-radius:1rem;background:rgba(25,28,35,.8);backdrop-filter:blur(14px);box-shadow:var(--shadow);animation:float 5s ease-in-out infinite}.float-card small{color:var(--muted)}.chart{height:58px;margin-top:.8rem;display:flex;gap:5px;align-items:end}.chart i{display:block;flex:1;background:var(--acid);border-radius:4px 4px 0 0}.chart i:nth-child(1){height:25%}.chart i:nth-child(2){height:42%}.chart i:nth-child(3){height:36%}.chart i:nth-child(4){height:72%}.chart i:nth-child(5){height:90%}@keyframes float{50%{transform:translateY(-14px)}}.strip{border-block:1px solid var(--line);padding:1.1rem 0;color:var(--muted);overflow:hidden}.strip-inner{display:flex;gap:2.4rem;white-space:nowrap;font:500 .72rem "DM Mono",monospace;letter-spacing:.08em}.strip strong{color:var(--paper)}section{padding:clamp(5rem,10vw,9rem) 0}.section-top{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:2.5rem}.section-title{max-width:760px;margin:.75rem 0 0;font-size:clamp(2.5rem,5.5vw,5.7rem);line-height:.9;letter-spacing:-.09em}.section-copy{max-width:360px;color:var(--muted);line-height:1.6}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.service,.why-card,.lab-card{min-height:320px;padding:1.35rem;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(135deg,rgba(255,255,255,.055),transparent);transition:.3s var(--ease)}.service:hover,.why-card:hover,.project:hover{transform:translateY(-6px);border-color:rgba(199,255,69,.65)}.service-top{display:flex;justify-content:space-between;color:var(--acid)}.service h3{margin:4.8rem 0 .55rem;font-size:1.4rem;letter-spacing:-.05em}.service p,.service li{color:var(--muted);font-size:.9rem;line-height:1.55}.service ul{padding-left:1rem}.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}.project{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);transition:.35s var(--ease)}.project-img{aspect-ratio:16/10;overflow:hidden;background:#222}.project-img img{width:100%;height:100%;object-fit:cover;opacity:.7;transition:.6s var(--ease)}.project:hover img{transform:scale(1.06);opacity:.88}.project-body{padding:1.25rem}.project-meta{display:flex;justify-content:space-between;gap:1rem;color:var(--muted);font:400 .7rem "DM Mono",monospace;letter-spacing:.06em}.project h3{margin:.8rem 0;font-size:clamp(1.5rem,3vw,2.3rem);letter-spacing:-.07em}.project p{color:var(--muted);line-height:1.5}.text-button{border:0;background:none;padding:.6rem 0;color:var(--acid);font-weight:600}.case-panel{margin-top:1.2rem;padding:clamp(1.4rem,4vw,3rem);border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);display:none}.case-panel.active{display:block}.case-panel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}.case-panel p{color:var(--muted);line-height:1.55}.compare{position:relative;max-width:1030px;margin:auto;aspect-ratio:16/8;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:#17191f}.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.after-wrap{position:absolute;inset:0 auto 0 0;width:50%;overflow:hidden;border-right:2px solid var(--acid)}.after-wrap img{width:calc(100vw - 2 * var(--gutter));max-width:1030px}.compare input{position:absolute;inset:0;width:100%;opacity:0;cursor:ew-resize}.handle{position:absolute;left:50%;top:50%;width:42px;height:42px;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;background:var(--acid);color:var(--ink);pointer-events:none}.compare-label{position:absolute;z-index:2;top:1rem;padding:.45rem .7rem;border-radius:999px;background:rgba(9,10,13,.75);font:500 .68rem "DM Mono",monospace}.before-label{left:1rem}.after-label{right:1rem}.lab{background:linear-gradient(110deg,#151a0e,#090a0d 50%)}.lab-grid,.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.lab-card{min-height:220px}.tag{display:inline-block;padding:.35rem .5rem;border:1px solid var(--line);border-radius:999px;color:var(--acid);font:500 .65rem "DM Mono",monospace}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.stat{padding:2rem 1rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.stat b{display:block;font-size:clamp(2.3rem,5vw,5rem);letter-spacing:-.1em}.stat span{color:var(--muted)}.timeline{display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:1px solid var(--line)}.step{position:relative;padding:1.4rem 1rem 0;border-left:1px solid var(--line);min-height:180px}.step:last-child{border-right:1px solid var(--line)}.step i{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:var(--acid);color:var(--ink);font-style:normal;font:500 .7rem "DM Mono",monospace}.step h3{font-size:1rem}.step p{color:var(--muted);font-size:.86rem;line-height:1.5}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1rem}.about-main{padding:clamp(1.5rem,5vw,4rem);border-radius:var(--radius);background:var(--paper);color:var(--ink)}.about-main h2{font-size:clamp(2.5rem,5vw,5rem);line-height:.9;letter-spacing:-.09em}.perspective{padding:1.5rem;border:1px solid var(--line);border-radius:var(--radius)}.perspective p{color:var(--muted);line-height:1.55}.why-grid{grid-template-columns:repeat(4,1fr)}.why-card{min-height:210px}.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.quote{padding:1.4rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}.quote p{font-size:1.12rem;line-height:1.45}.quote footer{color:var(--muted);font-size:.82rem}.estimator-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:2rem}.estimator-nav{display:grid;gap:.6rem}.estimator-nav button{padding:.8rem;border:1px solid var(--line);border-radius:.6rem;text-align:left;background:transparent;color:var(--muted)}.estimator-nav button.active{background:var(--acid-dim);color:var(--paper);border-color:var(--acid)}.estimator-panel{padding:clamp(1.4rem,4vw,2.5rem);border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}.option-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin:1.3rem 0}.choice{position:relative;padding:1rem;border:1px solid var(--line);border-radius:.7rem;cursor:pointer}.choice input{position:absolute;opacity:0}.choice:has(input:checked){border-color:var(--acid);background:var(--acid-dim)}.summary{margin-top:1.3rem;padding:1rem;border-radius:.7rem;background:#0b0c10;color:var(--muted);font-size:.88rem;line-height:1.7}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}.contact-copy{font-size:clamp(2rem,4vw,4rem);line-height:.95;letter-spacing:-.08em}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.field{display:grid;gap:.45rem}.field.full{grid-column:1/-1}.field label{font-size:.78rem;color:var(--muted)}.field input,.field textarea{width:100%;padding:.85rem 0;border:0;border-bottom:1px solid var(--line);outline:0;background:transparent;color:var(--paper);border-radius:0}.field textarea{min-height:105px;resize:vertical}.form-status{min-height:1.4rem;color:var(--acid);font-size:.85rem}.site-footer{padding:3rem 0 1.5rem;border-top:1px solid var(--line)}.footer-grid{display:grid;grid-template-columns:2fr repeat(2,1fr);gap:2rem}.footer-grid p,.footer-grid a{color:var(--muted);font-size:.88rem;line-height:1.8}.footer-grid nav{display:grid}.footer-bottom{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1.3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.75rem}.reveal{opacity:0;transform:translateY(16px);transition:.65s var(--ease)}.reveal.visible{opacity:1;transform:none}@media(max-width:850px){.desktop-nav,.header-cta{display:none}.menu-button{display:block}.hero{min-height:auto}.hero-grid,.about-grid,.estimator-wrap,.contact-grid{grid-template-columns:1fr}.visual{min-height:340px}.cards{grid-template-columns:repeat(2,1fr)}.lab-grid{grid-template-columns:1fr}.case-panel-grid{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr;border-top:0}.step{min-height:auto;padding:0 0 1.4rem 3rem;border:0;border-left:1px solid var(--line)}.step:last-child{border-right:0}.step i{position:absolute;left:-16px}.footer-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.hero{padding-top:4rem}.hero h1{font-size:3.4rem}.visual{min-height:280px}.cards,.work-grid,.stats,.why-grid,.testimonial-grid,.form-grid{grid-template-columns:1fr}.section-top{display:block}.section-copy{margin-top:1rem}.case-panel-grid,.option-grid{grid-template-columns:1fr}.stat{padding:1.4rem}.footer-grid{grid-template-columns:1fr}.footer-bottom{display:block}.footer-bottom span{display:block;margin-bottom:.5rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
   </style>
   <script src="/_sdk/0e8d3a91e1c6f495.data_sdk.js" type="text/javascript" integrity="sha512-c00oDoGjsMgluCLLEyVl3suwEkgjOGGplVFbsilUoBg4aMKNmsL3mwsc9r0dPn95qiSZyjBousQXgROkAW7p/w=="></script>
   <script src="/_sdk/04cc6185e046f597.resizing_sdk.js" type="text/javascript" integrity="sha512-CiE/G92aQF0nxneFg1kdOvXih8sQ1Z2a2QI3+r/WvzJwQqH6+IyB3iL07OkJmpm3ABAaf07+FnqWny98f5sR6w=="></script>
  </head>
- <body data-template-id="__page-root" class="w-full" style="background: rgb(10, 10, 11);"><!-- Navigation -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 nav-blur border-b border-transparent transition-all duration-300" style="border-color: transparent;">
-   <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between"><a href="#" data-template-id="nav-logo" class="canva-text text-lg font-bold tracking-tight" style="color: rgb(240, 240, 242); font-weight: 700; font-style: normal; font-size: 16px;">TECH KID</a>
-    <div class="hidden md:flex items-center gap-8"><a href="#work" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Work</a> <a href="#services" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Services</a> <a href="#about" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">About</a> <a href="#lab" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Process</a> <a href="#contact" class="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Contact</a>
-    </div><a href="#contact" data-template-id="nav-cta" class="canva-button hidden md:inline-flex btn-primary !py-2.5 !px-5 !text-sm" style="background: rgb(99, 102, 241); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Start a Project</a> <button id="menu-toggle" class="md:hidden text-[var(--text-primary)]" aria-label="Toggle menu"><i data-lucide="menu" style="width:24px;height:24px;"></i></button>
+ <body data-template-id="__page-root" style="background: rgb(9, 10, 13);">
+  <header class="site-header" id="top">
+   <div class="shell nav-row"><a class="brand" href="#top" aria-label="Tech Kid home">TECH <span>KID</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#lab">Lab</a><a href="#contact">Contact</a>
+    </nav><a data-template-id="header-cta" class="canva-button button primary header-cta" href="#contact" style="background: rgb(199, 255, 69); color: rgb(9, 10, 13); font-weight: 600; font-style: normal; font-size: 16px;">Start a Project</a> <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu"><i data-lucide="menu"></i></button>
    </div>
-  </nav><!-- Mobile Nav -->
-  <div id="mobile-nav" class="mobile-nav"><button id="menu-close" class="absolute top-5 right-6 text-[var(--text-primary)]" aria-label="Close menu"><i data-lucide="x" style="width:28px;height:28px;"></i></button> <a href="#work" class="mobile-link">Work</a> <a href="#services" class="mobile-link">Services</a> <a href="#about" class="mobile-link">About</a> <a href="#lab" class="mobile-link">Process</a> <a href="#contact" class="mobile-link">Contact</a>
-  </div><!-- Hero -->
-  <header class="min-h-screen flex items-center pt-16 relative overflow-hidden">
-   <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-12 items-center py-20">
-    <div>
-     <p data-template-id="hero-label" class="canva-text section-label mb-6 hero-reveal hero-reveal-d1" style="color: rgb(99, 102, 241); font-weight: 600; font-style: normal; font-size: 12px;">TECH KID / DIGITAL TECHNOLOGY</p>
-     <h1 data-template-id="hero-heading" class="canva-text hero-heading mb-4 hero-reveal hero-reveal-d2" style="color: rgb(240, 240, 242); font-weight: 800; font-style: normal; font-size: 32px;">BUILD DIGITAL EXPERIENCES.</h1>
-     <p data-template-id="hero-subheading" class="canva-text hero-sub gradient-text mb-6 hero-reveal hero-reveal-d3" style="color: rgb(129, 140, 248); font-weight: 600; font-style: normal; font-size: 16px;">Websites. Brands. Digital Growth.</p>
-     <p data-template-id="hero-copy" class="canva-text text-[var(--text-secondary)] text-lg max-w-lg mb-10 hero-reveal hero-reveal-d4" style="line-height: 1.7; color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">We design and build digital experiences that help businesses look better, work smarter and grow online.</p>
-     <div class="flex flex-wrap gap-4 hero-reveal hero-reveal-d4"><a href="#contact" data-template-id="hero-cta-primary" class="canva-button btn-primary" style="background: rgb(99, 102, 241); color: rgb(255, 255, 255); font-weight: 600; font-style: normal; font-size: 16px;">Start a Project →</a> <a href="#work" data-template-id="hero-cta-secondary" class="canva-button btn-secondary" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">Explore Our Work ↓</a>
-     </div>
-    </div>
-    <div class="hidden lg:block relative" style="height: 420px;">
-     <div class="absolute top-0 right-0 w-72 glass-card p-3 floating" style="box-shadow: 0 20px 60px rgba(0,0,0,0.4);">
-      <div class="flex gap-1.5 mb-2">
-       <span class="w-2.5 h-2.5 rounded-full bg-red-400"></span><span class="w-2.5 h-2.5 rounded-full bg-yellow-400"></span><span class="w-2.5 h-2.5 rounded-full bg-green-400"></span>
-      </div><img data-template-id="hero-mockup-1" class="canva-image rounded-lg w-full h-40 object-cover" loading="lazy" src="https://images.pexels.com/photos/19876064/pexels-photo-19876064.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="An aesthetically pleasing workspace featuring a laptop with a photographer's website">
-     </div>
-     <div class="absolute bottom-4 left-0 w-64 glass-card p-3 floating-delay" style="box-shadow: 0 20px 60px rgba(0,0,0,0.4);">
-      <div class="flex gap-1.5 mb-2">
-       <span class="w-2.5 h-2.5 rounded-full bg-red-400"></span><span class="w-2.5 h-2.5 rounded-full bg-yellow-400"></span><span class="w-2.5 h-2.5 rounded-full bg-green-400"></span>
-      </div><img data-template-id="hero-mockup-2" class="canva-image rounded-lg w-full h-36 object-cover" loading="lazy" src="https://images.pexels.com/photos/16675631/pexels-photo-16675631.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Smartphone displaying an ecommerce website">
-     </div>
-    </div>
+  </header>
+  <aside class="drawer" id="mobile-drawer" aria-label="Mobile menu">
+   <div class="drawer-top">
+    <a class="brand" href="#top">TECH <span>KID</span></a><button class="menu-button" type="button" aria-label="Close menu"><i data-lucide="x"></i></button>
    </div>
-  </header><!-- Work Section -->
-  <section id="work" class="py-24">
-   <div class="max-w-7xl mx-auto px-6">
-    <div class="fade-up mb-16">
-     <p data-template-id="work-label" class="canva-text section-label mb-3" style="color: rgb(99, 102, 241); font-weight: 600; font-style: normal; font-size: 12px;">SELECTED WORK</p>
-     <h2 data-template-id="work-heading" class="canva-text text-3xl md:text-4xl font-bold" style="color: rgb(240, 240, 242); font-weight: 700; font-style: normal; font-size: 24px;">Projects that deliver results.</h2>
+   <nav aria-label="Mobile navigation">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#lab">Lab</a><a href="#contact">Contact</a>
+   </nav>
+  </aside>
+  <main>
+   <section class="hero">
+    <div class="shell hero-grid">
+     <div class="reveal">
+      <div data-template-id="hero-label" class="canva-text eyebrow" style="color: rgb(199, 255, 69); font-weight: 500; font-style: normal; font-size: 16px;">TECH KID / DIGITAL TECHNOLOGY</div>
+      <h1 data-template-id="hero-title" class="canva-text" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 32px; letter-spacing: -0.1rem; line-height: 0.9;">BUILD DIGITAL EXPERIENCES.</h1>
+      <p data-template-id="hero-supporting" class="canva-text mono" style="color: rgb(199, 255, 69); font-weight: 500; font-style: normal; font-size: 16px;">Websites. Brands. Digital Growth.</p>
+      <p data-template-id="hero-copy" class="canva-text hero-lead" style="color: rgb(155, 160, 170); font-weight: 400; font-style: normal; font-size: 16px; line-height: 1.55;">We design and build digital experiences that help businesses look better, work smarter, and grow online.</p>
+      <div class="hero-actions">
+       <a data-template-id="hero-primary" class="canva-button button primary" href="#contact" style="background: rgb(199, 255, 69); color: rgb(9, 10, 13); font-weight: 600; font-style: normal; font-size: 16px;">Start a Project</a><a data-template-id="hero-secondary" class="canva-button button" href="#work" style="background: transparent; color: rgb(243, 241, 234); font-weight: 600; font-style: normal; font-size: 16px;">Explore Our Work</a>
+      </div>
+     </div>
+     <div class="visual reveal" aria-label="Abstract Tech Kid interface visual">
+      <div class="browser">
+       <div class="dots">
+        <b></b><b></b><b></b>
+       </div>
+       <div class="browser-line"></div>
+       <div class="browser-grid">
+        <div></div>
+        <div></div>
+       </div>
+      </div>
+      <div class="float-card">
+       <small class="mono">Growth signal</small>
+       <div class="chart">
+        <i></i><i></i><i></i><i></i><i></i>
+       </div>
+      </div>
+     </div>
     </div>
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-     <div class="fade-up glass-card overflow-hidden group">
-      <div class="p-4">
-       <img data-template-id="project-1-img" class="canva-image project-img" loading="lazy" src="https://images.pexels.com/photos/19876064/pexels-photo-19876064.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="An aesthetically pleasing workspace featuring a laptop with a photographer's website">
-      </div>
-      <div class="px-6 pb-6">
-       <p data-template-id="project-1-category" class="canva-text text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2" style="color: rgb(90, 90, 101); font-weight: 400; font-style: normal; font-size: 11px;">WEB DEVELOPMENT</p>
-       <h3 data-template-id="project-1-title" class="canva-text text-xl font-semibold mb-1" style="color: rgb(240, 240, 242); font-weight: 600; font-style: normal; font-size: 19px;">Photographer Portfolio</h3>
-       <p data-template-id="project-1-desc" class="canva-text text-sm text-[var(--text-secondary)]" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">Custom-built portfolio driving 3x more enquiries.</p>
-      </div>
-     </div>
-     <div class="fade-up glass-card overflow-hidden group">
-      <div class="p-4">
-       <img data-template-id="project-2-img" class="canva-image project-img" loading="lazy" src="https://images.pexels.com/photos/16675631/pexels-photo-16675631.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Smartphone displaying an ecommerce website">
-      </div>
-      <div class="px-6 pb-6">
-       <p data-template-id="project-2-category" class="canva-text text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2" style="color: rgb(90, 90, 101); font-weight: 400; font-style: normal; font-size: 11px;">E-COMMERCE</p>
-       <h3 data-template-id="project-2-title" class="canva-text text-xl font-semibold mb-1" style="color: rgb(240, 240, 242); font-weight: 600; font-style: normal; font-size: 19px;">Fashion Store Redesign</h3>
-       <p data-template-id="project-2-desc" class="canva-text text-sm text-[var(--text-secondary)]" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">Mobile-first store with 40% uplift in conversions.</p>
-      </div>
-     </div>
-     <div class="fade-up glass-card overflow-hidden group">
-      <div class="p-4">
-       <img data-template-id="project-3-img" class="canva-image project-img" loading="lazy" src="https://images.pexels.com/photos/4466420/pexels-photo-4466420.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Collection of black mockup business cards placed against white wall">
-      </div>
-      <div class="px-6 pb-6">
-       <p data-template-id="project-3-category" class="canva-text text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2" style="color: rgb(90, 90, 101); font-weight: 400; font-style: normal; font-size: 11px;">BRAND IDENTITY</p>
-       <h3 data-template-id="project-3-title" class="canva-text text-xl font-semibold mb-1" style="color: rgb(240, 240, 242); font-weight: 600; font-style: normal; font-size: 19px;">Luxury Brand System</h3>
-       <p data-template-id="project-3-desc" class="canva-text text-sm text-[var(--text-secondary)]" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">Complete identity from logo to digital guidelines.</p>
-      </div>
-     </div>
-     <div class="fade-up glass-card overflow-hidden group">
-      <div class="p-4">
-       <img data-template-id="project-4-img" class="canva-image project-img" loading="lazy" src="https://images.pexels.com/photos/12969403/pexels-photo-12969403.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A laptop displaying an analytics dashboard">
-      </div>
-      <div class="px-6 pb-6">
-       <p data-template-id="project-4-category" class="canva-text text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2" style="color: rgb(90, 90, 101); font-weight: 400; font-style: normal; font-size: 11px;">DIGITAL MARKETING</p>
-       <h3 data-template-id="project-4-title" class="canva-text text-xl font-semibold mb-1" style="color: rgb(240, 240, 242); font-weight: 600; font-style: normal; font-size: 19px;">Growth Campaign</h3>
-       <p data-template-id="project-4-desc" class="canva-text text-sm text-[var(--text-secondary)]" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">SEO and paid strategy doubling organic traffic.</p>
-      </div>
-     </div>
-     <div class="fade-up glass-card overflow-hidden group">
-      <div class="p-4">
-       <img data-template-id="project-5-img" class="canva-image project-img" loading="lazy" src="https://images.pexels.com/photos/2047905/pexels-photo-2047905.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Laptop partially opened, emitting vibrant multicolored lights in dark setting">
-      </div>
-      <div class="px-6 pb-6">
-       <p data-template-id="project-5-category" class="canva-text text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2" style="color: rgb(90, 90, 101); font-weight: 400; font-style: normal; font-size: 11px;">LANDING PAGE</p>
-       <h3 data-template-id="project-5-title" class="canva-text text-xl font-semibold mb-1" style="color: rgb(240, 240, 242); font-weight: 600; font-style: normal; font-size: 19px;">SaaS Product Launch</h3>
-       <p data-template-id="project-5-desc" class="canva-text text-sm text-[var(--text-secondary)]" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">High-converting landing page with 12% signup rate.</p>
-      </div>
-     </div>
-     <div class="fade-up glass-card overflow-hidden group">
-      <div class="p-4">
-       <img data-template-id="project-6-img" class="canva-image project-img" loading="lazy" src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="A smartphone displaying various social media icons">
-      </div>
-      <div class="px-6 pb-6">
-       <p data-template-id="project-6-category" class="canva-text text-xs uppercase tracking-widest text-[var(--text-muted)] mb-2" style="color: rgb(90, 90, 101); font-weight: 400; font-style: normal; font-size: 11px;">SOCIAL MEDIA</p>
-       <h3 data-template-id="project-6-title" class="canva-text text-xl font-semibold mb-1" style="color: rgb(240, 240, 242); font-weight: 600; font-style: normal; font-size: 19px;">Content Strategy</h3>
-       <p data-template-id="project-6-desc" class="canva-text text-sm text-[var(--text-secondary)]" style="color: rgb(138, 138, 149); font-weight: 400; font-style: normal; font-size: 16px;">Social presence growing engagement by 280%.</p>
-      </div>
-     </div>
+   </section>
+   <div class="strip">
+    <div class="shell strip-inner">
+     <span>WEB DEVELOPMENT</span><span>•</span><span>SOCIAL MEDIA</span><span>•</span><span>DIGITAL DESIGN</span><span>•</span><strong>[REPLACE: CLIENT / PROJECT NAME]</strong><span>•</span><strong>[REPLACE: CLIENT / PROJECT NAME]</strong>
     </div>
    </div>
-  </section><!-- Services Section -->
-  <section id="services" class="py-24" style="background: var(--bg-secondary);">
-   <div class="max-w-7xl mx-auto px-6">
-    <div class="fade-up mb-16">
-     <p data-template-id="services-label"
+   <section id="services">
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Capabilities
+       </div>
+       <h2 data-template-id="services-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">WHAT WE BUILD</h2>
+      </div>
+      <p data-template-id="services-copy" class="canva-text section-copy" style="color: rgb(155, 160, 170); font-weight: 400; font-style: normal; font-size: 16px; line-height: 1.6;">A focused mix of strategy, design, and technology for businesses ready to make a stronger digital impression.</p>
+     </div>
+     <div class="cards reveal">
+      <article class="service">
+       <div class="service-top">
+        <span class="mono">01</span><i data-lucide="code-2"></i>
+       </div>
+       <h3>Web Development</h3>
+       <p>Fast, flexible websites built for real business momentum.</p>
+       <ul>
+        <li>Websites &amp; landing pages</li>
+        <li>E-commerce</li>
+        <li>CMS foundations</li>
+       </ul>
+      </article>
+      <article class="service">
+       <div class="service-top">
+        <span class="mono">02</span><i data-lucide="share-2"></i>
+       </div>
+       <h3>Social Media</h3>
+       <p>Strategic, consistent content systems for meaningful attention.</p>
+       <ul>
+        <li>Content direction</li>
+        <li>Social design systems</li>
+        <li>Campaign creative</li>
+       </ul>
+      </article>
+      <article class="service">
+       <div class="service-top">
+        <span class="mono">03</span><i data-lucide="pen-tool"></i>
+       </div>
+       <h3>Digital Design</h3>
+       <p>Distinctive visual identities that make every touchpoint clearer.</p>
+       <ul>
+        <li>Brand identity</li>
+        <li>UI / UX design</li>
+        <li>Digital collateral</li>
+       </ul>
+      </article>
+      <article class="service">
+       <div class="service-top">
+        <span class="mono">04</span><i data-lucide="trending-up"></i>
+       </div>
+       <h3>Digital Growth</h3>
+       <p>Practical optimisation focused on the next valuable action.</p>
+       <ul>
+        <li>Conversion paths</li>
+        <li>Analytics foundations</li>
+        <li>Growth experiments</li>
+       </ul>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="work">
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Selected work
+       </div>
+       <h2 data-template-id="work-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">SELECTED WORK</h2>
+      </div>
+      <p class="section-copy">Conceptual portfolio placeholders. Replace all project content with approved client work.</p>
+     </div>
+     <div class="work-grid">
+      <article class="project reveal">
+       <div class="project-img">
+        <img data-template-id="project-beauty-image" class="canva-image" loading="lazy" src="https://images.pexels.com/photos/36339062/pexels-photo-36339062.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Elegant face cream container displayed on minimalist pedestals with artistic branches.">
+       </div>
+       <div class="project-body">
+        <div class="project-meta">
+         <span>BEAUTY / WELLNESS</span><span>WEB + BRAND</span>
+        </div>
+        <h3>BEAUTY GLOW</h3>
+        <p>[REPLACE: Short project description and outcome.]</p><button class="text-button case-trigger" data-project="beauty" type="button">View Case Study <i data-lucide="arrow-up-right"></i></button>
+       </div>
+      </article>
+      <article class="project reveal">
+       <div class="project-img">
+        <img data-template-id="project-blessed-image" class="canva-image" loading="lazy" src="https://images.pexels.com/photos/6646917/pexels-photo-6646917.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Volunteers distribute bottled water and supplies to diverse individuals in an outdoor setting, showcasing community support.">
+       </div>
+       <div class="project-body">
+        <div class="project-meta">
+         <span>COMMUNITY</span><span>WEB + SOCIAL</span>
+        </div>
+        <h3>BLESSED NATION</h3>
+        <p>[REPLACE: Short project description and outcome.]</p><button class="text-button case-trigger" data-project="blessed" type="button">View Case Study <i data-lucide="arrow-up-right"></i></button>
+       </div>
+      </article>
+      <article class="project reveal">
+       <div class="project-img">
+        <img data-template-id="project-urban-image" class="canva-image" loading="lazy" src="https://images.pexels.com/photos/4903412/pexels-photo-4903412.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="Explore the stylish interior of a modern urban fashion store with vibrant clothing displays.">
+       </div>
+       <div class="project-body">
+        <div class="project-meta">
+         <span>RETAIL / FASHION</span><span>ECOMMERCE</span>
+        </div>
+        <h3>URBAN THREADS</h3>
+        <p>[REPLACE: Short project description and outcome.]</p><button class="text-button case-trigger" data-project="urban" type="button">View Case Study <i data-lucide="arrow-up-right"></i></button>
+       </div>
+      </article>
+      <article class="project reveal">
+       <div class="project-img">
+        <img data-template-id="project-nova-image" class="canva-image" loading="lazy" src="https://images.pexels.com/photos/37320179/pexels-photo-37320179.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="A sleek glass skyscraper reflecting the blue sky and clouds, showcasing modern architectural design.">
+       </div>
+       <div class="project-body">
+        <div class="project-meta">
+         <span>CONSULTING</span><span>WEB + STRATEGY</span>
+        </div>
+        <h3>NOVA CONSULTING</h3>
+        <p>[REPLACE: Short project description and outcome.]</p><button class="text-button case-trigger" data-project="nova" type="button">View Case Study <i data-lucide="arrow-up-right"></i></button>
+       </div>
+      </article>
+     </div>
+     <article class="case-panel" id="case-panel" aria-live="polite">
+      <div class="eyebrow">
+       Case study preview
+      </div>
+      <h3 id="case-name"></h3>
+      <div class="case-panel-grid">
+       <div>
+        <span class="mono">Challenge</span>
+        <p id="case-challenge"></p>
+       </div>
+       <div>
+        <span class="mono">Approach</span>
+        <p id="case-approach"></p>
+       </div>
+       <div>
+        <span class="mono">What we built</span>
+        <p id="case-built"></p>
+       </div>
+       <div>
+        <span class="mono">Result</span>
+        <p id="case-result"></p>
+       </div>
+      </div><button class="text-button" id="next-case" type="button">Next Project <i data-lucide="arrow-right"></i></button>
+     </article>
+    </div>
+   </section>
+   <section>
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Transformation
+       </div>
+       <h2 data-template-id="compare-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">FROM ORDINARY TO OUTSTANDING.</h2>
+      </div>
+     </div>
+     <div class="compare reveal" id="compare"><span class="compare-label before-label">ORDINARY</span><span class="compare-label after-label">OUTSTANDING</span> <img data-template-id="before-image" class="canva-image" loading="lazy" src="https://images.pexels.com/photos/7191162/pexels-photo-7191162.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="A laptop displaying an online checkout form, highlighting technology and e-commerce.">
+      <div class="after-wrap" id="after-wrap">
+       <img data-template-id="after-image" class="canva-image" loading="lazy" src="https://images.pexels.com/photos/19876064/pexels-photo-19876064.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1280" alt="An aesthetically pleasing workspace featuring a laptop with a photographer's website, surrounded by minimalist decor.">
+      </div>
+      <div class="handle" id="compare-handle">
+       <i data-lucide="move-horizontal"></i>
+      </div><input id="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare ordinary and outstanding design">
+     </div>
+    </div>
+   </section>
+   <section id="lab" class="lab">
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Tech Kid Lab
+       </div>
+       <h2 data-template-id="lab-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">TECH KID LAB</h2>
+      </div>
+      <p class="section-copy">A space for useful ideas, experiments, and digital tools in progress.</p>
+     </div>
+     <div class="lab-grid reveal">
+      <article class="lab-card">
+       <span class="tag">BUILDING</span>
+       <h3>Local Growth Toolkit</h3>
+       <p>[REPLACE: One-line experiment description.]</p>
+      </article>
+      <article class="lab-card">
+       <span class="tag">EXPERIMENT</span>
+       <h3>Conversion Signals</h3>
+       <p>[REPLACE: One-line experiment description.]</p>
+      </article>
+      <article class="lab-card">
+       <span class="tag">COMING SOON</span>
+       <h3>Content System</h3>
+       <p>[REPLACE: One-line experiment description.]</p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section>
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Outcomes
+       </div>
+       <h2 data-template-id="results-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">BUILT TO CREATE RESULTS</h2>
+      </div>
+     </div>
+     <div class="stats reveal">
+      <div class="stat">
+       <b data-count="25">0</b><span>Websites Built</span>
+      </div>
+      <div class="stat">
+       <b data-count="15">0</b><span>Businesses Supported</span>
+      </div>
+      <div class="stat">
+       <b data-count="10">0</b><span>Digital Projects</span>
+      </div>
+      <div class="stat">
+       <b data-count="5">0</b><span>Industries</span>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section>
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Process
+       </div>
+       <h2 data-template-id="process-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">HOW WE WORK</h2>
+      </div>
+     </div>
+     <div class="timeline reveal">
+      <article class="step">
+       <i>01</i>
+       <h3>Discover</h3>
+       <p>Clarify the business need, audience, and opportunity.</p>
+      </article>
+      <article class="step">
+       <i>02</i>
+       <h3>Define</h3>
+       <p>Set priorities, scope, and a smart path forward.</p>
+      </article>
+      <article class="step">
+       <i>03</i>
+       <h3>Design</h3>
+       <p>Shape the identity, interface, and user journey.</p>
+      </article>
+      <article class="step">
+       <i>04</i>
+       <h3>Build</h3>
+       <p>Develop responsive, performance-conscious systems.</p>
+      </article>
+      <article class="step">
+       <i>05</i>
+       <h3>Refine</h3>
+       <p>Test details and polish the experience.</p>
+      </article>
+      <article class="step">
+       <i>06</i>
+       <h3>Grow</h3>
+       <p>Launch with a foundation for the next move.</p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="about">
+    <div class="shell about-grid reveal">
+     <article class="about-main">
+      <div class="eyebrow" style="color:#29300c">
+       About Tech Kid
+      </div>
+      <h2 data-template-id="about-title" class="canva-text" style="color: rgb(9, 10, 13); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">TECHNOLOGY SHOULD SOLVE REAL PROBLEMS.</h2>
+      <p>Tech Kid brings clear thinking, craft, and useful technology together to help ambitious businesses move forward online.</p>
+     </article>
+     <aside class="perspective">
+      <span class="mono">Technology perspective</span>
+      <h3>Build what works.</h3>
+      <p>Thoughtful systems, useful data, and performant experiences—without unnecessary complexity.</p><br><span class="mono">Business perspective</span>
+      <h3>Make it matter.</h3>
+      <p>Every decision should make your offer clearer, your work easier, or your next customer more likely to act.</p>
+     </aside>
+    </div>
+   </section>
+   <section>
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Difference
+       </div>
+       <h2 data-template-id="why-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">WHY TECH KID</h2>
+      </div>
+     </div>
+     <div class="why-grid reveal">
+      <article class="why-card">
+       <i data-lucide="briefcase-business"></i>
+       <h3>Business-First</h3>
+       <p>Creative work anchored to a real commercial objective.</p>
+      </article>
+      <article class="why-card">
+       <i data-lucide="sparkles"></i>
+       <h3>Custom</h3>
+       <p>Built around your business, not forced into a generic template.</p>
+      </article>
+      <article class="why-card">
+       <i data-lucide="gauge"></i>
+       <h3>Performance</h3>
+       <p>Fast, focused, mobile-ready experiences from the start.</p>
+      </article>
+      <article class="why-card">
+       <i data-lucide="handshake"></i>
+       <h3>Long-Term</h3>
+       <p>A practical partner for the work that happens after launch.</p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section>
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Testimonials
+       </div>
+       <h2 data-template-id="testimonial-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">WORDS TO REPLACE WITH THE REAL ONES.</h2>
+      </div>
+      <p class="section-copy">Replace these placeholders only with approved feedback.</p>
+     </div>
+     <div class="testimonial-grid reveal">
+      <blockquote class="quote">
+       <p>“[REPLACE WITH APPROVED CLIENT TESTIMONIAL.]”</p>
+       <footer>
+        [CLIENT NAME / ROLE / BUSINESS]
+       </footer>
+      </blockquote>
+      <blockquote class="quote">
+       <p>“[REPLACE WITH APPROVED CLIENT TESTIMONIAL.]”</p>
+       <footer>
+        [CLIENT NAME / ROLE / BUSINESS]
+       </footer>
+      </blockquote>
+      <blockquote class="quote">
+       <span class="tag">OPTIONAL VIDEO TESTIMONIAL</span>
+       <p>“[REPLACE WITH APPROVED CLIENT TESTIMONIAL OR VIDEO PLACEHOLDER.]”</p>
+       <footer>
+        [CLIENT NAME / ROLE / BUSINESS]
+       </footer>
+      </blockquote>
+     </div>
+    </div>
+   </section>
+   <section id="estimator">
+    <div class="shell">
+     <div class="section-top reveal">
+      <div>
+       <div class="eyebrow">
+        Project estimator
+       </div>
+       <h2 data-template-id="estimator-title" class="canva-text section-title" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.09rem;">LET'S BUILD YOUR PROJECT.</h2>
+      </div>
+      <p class="section-copy">No prices are shown until your own pricing model is configured.</p>
+     </div>
+     <div class="estimator-wrap reveal">
+      <nav class="estimator-nav" aria-label="Estimator steps">
+       <button class="active" data-step="need" type="button">01 / Need</button><button data-step="size" type="button">02 / Project size</button><button data-step="features" type="button">03 / Features</button><button data-step="timeline" type="button">04 / Timeline</button><button data-step="summary" type="button">05 / Summary</button>
+      </nav>
+      <div class="estimator-panel">
+       <div id="estimator-content"></div>
+       <div class="summary" id="estimate-summary">
+        Select your project needs to build a brief.
+       </div><button data-template-id="quote-cta" class="canva-button button primary" id="quote-request" type="button" style="background: rgb(199, 255, 69); color: rgb(9, 10, 13); font-weight: 600; font-style: normal; font-size: 16px;">Request a Quote</button>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="contact">
+    <div class="shell contact-grid reveal">
+     <div>
+      <div class="eyebrow">
+       Contact
+      </div>
+      <h2 data-template-id="contact-title" class="canva-text contact-copy" style="color: rgb(243, 241, 234); font-weight: 700; font-style: normal; font-size: 24px; letter-spacing: -0.08rem;">HAVE A PROJECT IN MIND?</h2>
+      <p data-template-id="contact-copy" class="canva-text section-copy" style="margin-top: 1.3rem; color: rgb(155, 160, 170); font-weight: 400; font-style: normal; font-size: 16px; line-height: 1.6;">Tell us what you are building, where you want to go, and what is getting in the way.</p>
+     </div>
+     <form id="contact-form" novalidate="">
+      <div class="form-grid">
+       <div class="field">
+        <label for="name">Name</label><input id="name" name="name" autocomplete="name" required="">
+       </div>
+       <div class="field">
+        <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required="">
+       </div>
+       <div class="field">
+        <label for="business">Business</label><input id="business" name="business">
+       </div>
+       <div class="field">
+        <label for="budget">Estimated budget</label><select id="budget" name="budget"><option value="">Select a range</option><option>[REPLACE: Budget range]</option><option>[REPLACE: Budget range]</option></select>
+       </div>
+       <div class="field full">
+        <label for="message">Tell us about the project</label><textarea id="message" name="message" required=""></textarea>
+       </div>
+      </div>
+      <p class="form-status" id="form-status" aria-live="polite"></p><button data-template-id="contact-submit" class="canva-button button primary" type="submit" style="background: rgb(199, 255, 69); color: rgb(9, 10, 13); font-weight: 600; font-style: normal; font-size: 16px;">Start the Conversation</button>
+     </form>
+    </div>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="shell">
+    <div class="footer-grid">
+     <div>
+      <a class="brand" href="#top">TECH <span>KID</span></a>
+      <p>[REPLACE: A concise Tech Kid tagline.]</p>
+     </div>
+     <nav aria-label="Footer navigation">
+      <strong>Navigate</strong><a href="#work">Work</a><a href="#services">Services</a><a href="#contact">Contact</a>
+     </nav>
+     <nav aria-label="Social links">
+      <strong>Elsewhere</strong><a href="REPLACE_WITH_SOCIAL_URL" target="_blank" rel="noopener noreferrer">Instagram [REPLACE]</a><a href="REPLACE_WITH_SOCIAL_URL" target="_blank" rel="noopener noreferrer">LinkedIn [REPLACE]</a>
+     </nav>
+    </div>
+    <div class="footer-bottom">
+     <span>© 2026 Tech Kid. All rights reserved.</span><span><a href="privacy.html">Privacy Policy</a> &nbsp; / &nbsp; <a href="terms.html">Terms</a></span>
+    </div>
+   </div>
+  </footer>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Tech Kid","url":"REPLACE_WITH_DOMAIN/"},{"@type":"Organization","name":"Tech Kid","url":"REPLACE_WITH_DOMAIN/","logo":"REPLACE_WITH_DOMAIN/assets/logos/logo.svg"}]}</script>
+  <script src="/_sdk/b8fc9aac2a1ee7fa.editing_sdk.js" integrity="sha512-0BDfjlda5WnGBb/gQP/bLynj6/01veZ9b+fYg78jNuknRGKsUHsXKtTCAOVAPQK2g457p9USMdsRyZFo8+UgRA=="></script>
+  <script>
+    // data.js equivalent — REPLACE THIS central configuration before deployment.
+    const SITE={formEndpoint:"REPLACE_WITH_FORM_ENDPOINT",formProvider:"none"};
+    const CASES={
+      beauty:{name:"BEAUTY GLOW",challenge:"[REPLACE: Challenge for Beauty Glow.]",approach:"[REPLACE: Strategic approach.]",built:"[REPLACE: What was built.]",result:"[INSERT RESULT]"},
+      blessed:{name:"BLESSED NATION",challenge:"[REPLACE: Challenge for Blessed Nation.]",approach:"[REPLACE: Strategic approach.]",built:"[REPLACE: What was built.]",result:"[INSERT RESULT]"},
+      urban:{name:"URBAN THREADS",challenge:"[REPLACE: Challenge for Urban Threads.]",approach:"[REPLACE: Strategic approach.]",built:"[REPLACE: What was built.]",result:"[INSERT RESULT]"},
+      nova:{name:"NOVA CONSULTING",challenge:"[REPLACE: Challenge for Nova Consulting.]",approach:"[REPLACE: Strategic approach.]",built:"[REPLACE: What was built.]",result:"[INSERT RESULT]"}
+    };
+    const estimator={need:[],size:"",features:[],timeline:""};
+    const steps={
+      need:{title:"What do you need?",multiple:true,options:["New website","Website refresh","Brand & digital design","Social media support"]},
+      size:{title:"How big is the project?",options:["Focused landing page","Small business site","Multi-page platform","Custom / not sure yet"]},
+      features:{title:"What should it include?",multiple:true,options:["Content management","Online store","Booking / enquiries","Analytics & optimisation"]},
+      timeline:{title:"When do you want to begin?",options:["As soon as possible","Within 1–2 months","This quarter","Still planning"]}
+    };
+    let activeStep="need";
+    const $=s=>document.querySelector(s);
+    function openCase(key){const c=CASES[key];$("#case-name").textContent=c.name;$("#case-challenge").textContent=c.challenge;$("#case-approach").textContent=c.approach;$("#case-built").textContent=c.built;$("#case-result").textContent=c.result;$("#case-panel").classList.add("active");$("#case-panel").dataset.current=key;$("#case-panel").scrollIntoView({behavior:"smooth",block:"nearest"})}
+    document.querySelectorAll(".case-trigger").forEach(b=>b.addEventListener("click",()=>openCase(b.dataset.project)));
+    $("#next-case").addEventListener("click",()=>{const keys=Object.keys(CASES),i=keys.indexOf($("#case-panel").dataset.current);openCase(keys[(i+1)%keys.length])});
+    function compare(value){$("#after-wrap").style.width=value+"%";$("#compare-handle").style.left=value+"%"} $("#compare-range").addEventListener("input",e=>compare(e.target.value));
+    function renderEstimator(){document.querySelectorAll(".estimator-nav button").forEach(b=>b.classList.toggle("active",b.dataset.step===activeStep));const box=$("#estimator-content");if(activeStep==="summary"){box.innerHTML="<h3>Your project brief</h3><p>Review your selected needs, then send this outline to Tech Kid.</p>";updateSummary();return}const step=steps[activeStep],type=step.multiple?"checkbox":"radio";box.innerHTML="<h3>"+step.title+"</h3><div class='option-grid'>"+step.options.map(o=>"<label class='choice'><input type='"+type+"' name='"+activeStep+"' value='"+o+"'>"+o+"</label>").join("")+"</div>";const saved=estimator[activeStep];box.querySelectorAll("input").forEach(i=>i.checked=Array.isArray(saved)?saved.includes(i.value):saved===i.value);box.querySelectorAll("input").forEach(i=>i.addEventListener("change",()=>{estimator[activeStep]=step.multiple?[...box.querySelectorAll("input:checked")].map(x=>x.value):i.value;updateSummary()}));}
+    function updateSummary(){const fmt=v=>Array.isArray(v)?(v.join(", ")||"Not selected"):(v||"Not selected");$("#estimate-summary").innerHTML="<strong>YOUR OUTLINE</strong><br>Need: "+fmt(estimator.need)+"<br>Size: "+fmt(estimator.size)+"<br>Features: "+fmt(estimator.features)+"<br>Timeline: "+fmt(estimator.timeline)}
+    document.querySelectorAll(".estimator-nav button").forEach(b=>b.addEventListener("click",()=>{activeStep=b.dataset.step;renderEstimator()}));renderEstimator();
+    $("#quote-request").addEventListener("click",()=>{$("#message").value="Project estimator summary:\nNeed: "+estimator.need.join(", ")+"\nSize: "+estimator.size+"\nFeatures: "+estimator.features.join(", ")+"\nTimeline: "+estimator.timeline+"\n\n";$("#contact").scrollIntoView({behavior:"smooth"});$("#message").focus()});
+    $("#contact-form").addEventListener("submit",async e=>{e.preventDefault();const status=$("#form-status");if(!e.currentTarget.checkValidity()){status.textContent="Please complete the required fields.";return}if(!SITE.formEndpoint||SITE.formEndpoint.includes("REPLACE_WITH")){status.textContent="Contact form setup is not connected yet. Replace SITE.formEndpoint with your Formspree, Netlify Forms, EmailJS, or custom API endpoint.";return}status.textContent="Sending your message…";try{const r=await fetch(SITE.formEndpoint,{method:"POST",body:new FormData(e.currentTarget),headers:{Accept:"application/json"}});if(!r.ok)throw Error();status.textContent="Thanks — your message has been sent.";e.currentTarget.reset()}catch{status.textContent="The message could not be sent. Please check the form endpoint configuration."}});
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");e.target.querySelectorAll("[data-count]").forEach(n=>{if(n.dataset.done)return;n.dataset.done=1;const end=+n.dataset.count,start=performance.now();const tick=t=>{n.textContent=Math.min(end,Math.round((t-start)/850*end))+"+";if(t-start<850)requestAnimationFrame(tick)};requestAnimationFrame(tick)})}}),{threshold:.15});document.querySelectorAll(".reveal,.stats").forEach(e=>observer.observe(e));
+    const header=$(".site-header");addEventListener("scroll",()=>header.classList.toggle("scrolled",scrollY>20),{passive:true});
+    const drawer=$("#mobile-drawer"),menuButtons=document.querySelectorAll(".menu-button");menuButtons.forEach(b=>b.addEventListener("click",()=>{const open=drawer.classList.toggle("open");document.querySelector(".site-header .menu-button").setAttribute("aria-expanded",open);document.body.style.overflow=open?"hidden":""}));drawer.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{drawer.classList.remove("open");document.body.style.overflow=""}));addEventListener("keydown",e=>{if(e.key==="Escape"){drawer.classList.remove("open");document.body.style.overflow=""}});
+    lucide.createIcons();
+  </script>
+ 
+</body></html>
